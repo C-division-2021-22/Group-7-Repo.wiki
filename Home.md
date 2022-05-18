@@ -5,5 +5,5 @@
 |2|ABHISHEK TERGAON|COMPUTER SCIENCE ENGINEERING|BELGAUM|PHOTOGRAPHY, TRAVELING|<img src="https://user-images.githubusercontent.com/105492653/168824109-ad8b623c-e1ad-4c6b-90aa-9b76a1b4c723.jpeg" width="150">|
 |3|PRASHANT PATIL|ELECTRONICS AND COMMUNICATION|BELGAUM|PLAYING|![](https://github.com/C-division-2021-22/Group-7-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%207.51.47%20PM.jpg?raw=true)|
 |4|REVATI PATIL|COMPUTER SCIENCE ENGINEERING |BELGAVI |PAINTING |
-![WhatsApp Image 2022-05-18 at 9 41 12 AM](https://user-images.githubusercontent.com/105492893/168958794-57e48e18-f117-4eae-9a9c-008c7c3a0aa0.jpeg)
+
 
