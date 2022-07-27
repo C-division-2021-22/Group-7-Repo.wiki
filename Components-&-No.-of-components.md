@@ -1,4 +1,4 @@
-# *Power Calculations*
+# *Components & No. of components*
 |Sl.No.|Component|No. of components|Specifications|
 |------|------|------|------|
 |01.|Servo motor|04|1500mA|
