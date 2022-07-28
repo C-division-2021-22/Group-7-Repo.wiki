@@ -22,7 +22,7 @@ weight of 11.5mm drill bit = 0.082kg
 weight of 2 drill bits of 11.5mm = 0.082kg*2 = 0.164kg
 (we used 2 drill bits of size 11.5mm in single row)
 Vertical force = W = m*g = 0.164N
-Torque = f*r=0.164g*5.75 = 0.943Nmm
+Torque = F*r=0.164g*5.75 = 0.943Nmm
 New torque = 1.5*0.943 = 1.4145Nmm
 RPM = 150
 
@@ -30,10 +30,16 @@ RPM = 150
 weight of 6mm drill bit = 0.0149kg
 weight of 3 drill bits of 6mm = 0.0149g*3 = 0.0447kg
 (we used 3 drill bits of size 6mm in single row)
-Vertical force = w =m*g = 0.0447N
-Torque = f*r = 0.0447*3 = 0.1341Nmm
+Vertical force = W =m*g = 0.0447N
+Torque = F*r = 0.0447*3 = 0.1341Nmm
 New torque = 1.5 * 0.1341 = 0.20115Nmm
 RPM = 1000
 
 3.Drill bit 3(2mm):
-weight of 
+weight of 2mm drill bit=0.05kg
+weight of 4 drill bits of 2mm =0.05*4 =0.2kg
+(we used 4 drill bits of size 2mm in single row)
+Vertical force= W =m*g = 0.2N
+Torque = F*r =0.2*1 =0.2Nmm
+New Torque = 1.5*0.2 =0.3Nmm
+RPM = 1000
