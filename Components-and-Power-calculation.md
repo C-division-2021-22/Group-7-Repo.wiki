@@ -28,7 +28,7 @@ RPM = 150
 
 2.Drill bit 2(6mm):
 weight of 6mm drill bit = 0.0149kg
-weight of 3 drill bits of 6mm = 0.0149g*3 = 0.0447kg
+weight of 3 drill bits of 6mm = 0.0149*3 = 0.0447kg
 (we used 3 drill bits of size 6mm in single row)
 Vertical force = W =m*g = 0.0447N
 Torque = F*r = 0.0447*3 = 0.1341Nmm
