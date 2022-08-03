@@ -43,3 +43,13 @@ Vertical force= W =m*g = 0.2N
 Torque = F*r =0.2*1 =0.2Nmm
 New Torque = 1.5*0.2 =0.3Nmm
 RPM = 1000
+
+
+
+Servo motor:100*3=300A
+Arduino mega:100*1=100A
+LED's:80+100+30=210
+Touch sensor:20*4=80
+Buzzer:20*1=20
+Vibration motor:75*1=75
+Total current:785*1.2=942
