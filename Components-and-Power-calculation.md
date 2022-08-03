@@ -13,8 +13,7 @@
 |11|Buzzer|1|20mA|
 
 
-# Calculations
-
+**Calculations**
  |For Servo motor:|
  |----------------|
 
