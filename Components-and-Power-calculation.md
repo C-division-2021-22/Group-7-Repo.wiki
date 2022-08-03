@@ -24,7 +24,6 @@
 |Torque = F*r=0.164g*5.75 = 0.943Nmm|
 |New torque = 1.5*0.943 = 1.4145Nmm|
 |RPM = 150|
-
 |2.Drill bit 2(6mm)|
 |weight of 6mm drill bit = 0.0149kg|
 |weight of 3 drill bits of 6mm = 0.0149*3 = 0.0447kg|
@@ -33,7 +32,6 @@
 |Torque = F*r = 0.0447*3 = 0.1341Nmm|
 |New torque = 1.5 * 0.1341 = 0.20115Nmm|
 |RPM = 1000|
-
 |3.Drill bit 3(2mm)|
 |weight of 2mm drill bit=0.05kg|
 |weight of 4 drill bits of 2mm =0.05*4 =0.2kg|
