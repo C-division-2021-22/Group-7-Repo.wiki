@@ -47,10 +47,10 @@
 
 
 
-Servo motor:100*3=300A
-Arduino mega:100*1=100A
-LED's:80+100+30=210
-Touch sensor:20*4=80
-Buzzer:20*1=20
-Vibration motor:75*1=75
-Total current:785*1.2=942
+|Servo motor:100*3=300A|
+|Arduino mega:100*1=100A|
+|LED's:80+100+30=210|
+|Touch sensor:20*4=80|
+|Buzzer:20*1=20|
+|Vibration motor:75*1=75|
+|Total current:785*1.2=942|
