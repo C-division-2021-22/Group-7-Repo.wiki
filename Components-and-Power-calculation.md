@@ -14,9 +14,8 @@
 
 
 **Calculations**
- |For Servo motor:|
- |----------------|
-
+ |For Servo motor|
+ |---------------|
 |1.Drill bit 1(11.5mm):|
 |weight of 11.5mm drill bit = 0.082kg|
 |weight of 2 drill bits of 11.5mm = 0.082kg*2 = 0.164kg|
