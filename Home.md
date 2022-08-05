@@ -1,7 +1,7 @@
 # INTRODUCTION OF OUR TEAM
 |SL.NO|NAME|BRANCH|ADDRESS|HOBBIES|PHOTO|
 |-----|----|------|-------|-------|-----|
-|1|SNEHA MIRJE|ELECTRONICS AND COMMUNICATION |CHICKODI|READING NOVELS|<img src="https://user-images.githubusercontent.com/105492794/168816230-0e9623c4-7744-4c5f-8174-6d59fff2073d.jpeg"  width="150">|
+|1|SNEHA MIRJE|ELECTRONICS AND COMMUNICATION |CHIKODI|READING NOVELS|<img src="https://user-images.githubusercontent.com/105492794/168816230-0e9623c4-7744-4c5f-8174-6d59fff2073d.jpeg"  width="150">|
 |2|ABHISHEK TERGAON|COMPUTER SCIENCE ENGINEERING|BELGAUM|PHOTOGRAPHY, TRAVELING|<img src="https://user-images.githubusercontent.com/105492653/168824109-ad8b623c-e1ad-4c6b-90aa-9b76a1b4c723.jpeg" width="150">|
 |3|PRASHANT PATIL|ELECTRONICS AND COMMUNICATION|BELGAUM|GAMING|![WhatsApp Image 2022-06-07 at 8 11 14 PM](https://user-images.githubusercontent.com/105492893/172520597-7ae52714-f93c-425b-a42c-32ba1d46c9e2.jpeg)
 |4|REVATI PATIL|COMPUTER SCIENCE ENGINEERING |BELGAVI |PAINTING |<img src="https://user-images.githubusercontent.com/105493072/168959215-2fcb271c-a0b5-4d23-b410-f4cfc74299c0.jpeg" width="150">|
