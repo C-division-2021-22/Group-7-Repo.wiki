@@ -1,3 +1,4 @@
-# Circuit Diagram:-
-![WhatsApp Image 2022-08-22 at 8 17 47 PM](https://user-images.githubusercontent.com/105493072/185950900-a675966d-5e12-431a-b492-147f51a9c469.jpeg)
+Working of Model:
+
+https://user-images.githubusercontent.com/105493072/185951624-57ae76f0-e9c1-4bcc-b2c3-ce6d485c1b20.mp4
 
