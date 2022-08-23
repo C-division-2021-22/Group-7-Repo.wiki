@@ -17,12 +17,14 @@
 |Vertical force = W = m*g = 0.164N|
 
 |2.Drill bit 2(6mm)|
+|------------------|
 |weight of 6mm drill bit = 0.0149kg|
 |weight of 3 drill bits of 6mm = 0.0149*3 = 0.0447kg|
 |(we used 3 drill bits of size 6mm in single row)|
 |Vertical force = W =m*g = 0.0447N|
 
 |3.Drill bit 3(2mm)|
+|------------------|
 |weight of 2mm drill bit=0.05kg|
 |weight of 4 drill bits of 2mm =0.05*4 =0.2kg|
 |(we used 4 drill bits of size 2mm in single row)|
