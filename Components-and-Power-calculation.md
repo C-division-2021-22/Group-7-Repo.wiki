@@ -10,18 +10,19 @@
 **Calculations**
  |For Servo motor|
  |---------------|
-|1.Drill bit 1(11.5mm):|
-|weight of 11.5mm drill bit = 0.082kg|
-|weight of 2 drill bits of 11.5mm = 0.082kg*2 = 0.164kg|
-|(we used 2 drill bits of size 11.5mm in single row)|
-|Vertical force = W = m*g = 0.164N|
+|1.Drill bit 1(8mm):|
+|weight of 8mm drill bit = 0.030kg|
+|weight of 1 drill bits of 8mm = 0.030kg*1 = 0.030kg|
+|(we used 1 drill bits of size 8mm in single row)|
+|Vertical force = W = m*g = 0.030N|
 
-|2.Drill bit 2(6mm)|
+
+|2.Drill bit 1(5mm)|
 |------------------|
-|weight of 6mm drill bit = 0.0149kg|
-|weight of 3 drill bits of 6mm = 0.0149*3 = 0.0447kg|
-|(we used 3 drill bits of size 6mm in single row)|
-|Vertical force = W =m*g = 0.0447N|
+|weight of 5mm drill bit = 0.0085kg|
+|weight of 1 drill bits of 5mm = 0.0085*1= 0.0085kg|
+|(we used 1 drill bits of size 5mm in single row)|
+|Vertical force = W =m*g = 0.0085N|
 
 |3.Drill bit 3(2mm)|
 |------------------|
