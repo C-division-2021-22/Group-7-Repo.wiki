@@ -28,7 +28,6 @@
 |(we used 4 drill bits of size 2mm in single row)|
 |Vertical force= W =m*g = 0.2N|
 
-
 |Current Calculation|
 |-------------------|
 |Servo motor:165*3=1950A|
