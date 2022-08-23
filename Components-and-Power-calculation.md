@@ -42,8 +42,8 @@
 
 |Current Calculation|
 |-------------------|
-|Servo motor:165*3=1950A|
+|Servo motor:300*3=900A|
 |Arduino mega:100*1=100A|
 |Touch sensor:20*3=60A|
 |Buzzer:20*1=20A|
-|Total current:785*1.2=2556A|
+|Total current:1080*1.2=1296A|
