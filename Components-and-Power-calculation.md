@@ -17,7 +17,7 @@
 |Vertical force = W = m*g = 0.030N|
 |vertical distance for operation,r=4mm|
 |Torque,T=F*r=0.030*4=0.12N|
-|RPM=
+
 
 
 |2.Drill bit 1(5mm)|
@@ -28,7 +28,7 @@
 |Vertical force = W =m*g = 0.0085N|
 |Vertical distance for operation,r=2.5mm|
 |Torque,T=F*r=0.0085*2.5=0.021N|
-|RPM=
+
 
 |3.Drill bit 1(2mm)|
 |------------------|
@@ -38,7 +38,7 @@
 |Vertical force= W =m*g = 0.05N|
 |Vertical distance for operation,r=1mm|
 |Torque,T=F*r=0.05*1=0.05N|
-|RPM=
+
 
 |Current Calculation|
 |-------------------|
